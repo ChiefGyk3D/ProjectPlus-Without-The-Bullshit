@@ -20,7 +20,7 @@ permissions:
 
 jobs:
   wiki:
-    uses: ChiefGyk3D/git-your-ship-together/.github/workflows/wiki-publish.yml@ff658b7c11a55eea1394af5fd1a3a1b4b09d9cd0 # v1.36.0
+    uses: ChiefGyk3D/git-your-ship-together/.github/workflows/wiki-publish.yml@5c1a813d8ad21adf845d221c59d17ce9406d5e53 # v1.41.0
     permissions:
       contents: write  # the publish job only; the generate job holds contents: read
     with:
